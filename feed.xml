@@ -5,7 +5,7 @@
     <description>RSS Feed gabungan dari berbagai sumber berita Indonesia</description>
     <link>https://github.com/Kimjo12/bansos-rss</link>
     <language>id</language>
-    <lastBuildDate>Tue, 22 Dec 2026 01:09:06 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 08:19:52 +0000</lastBuildDate>
     <ns0:link href="https://Kimjo12.github.io/bansos-rss/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Cara Mencairkan JHT Sebagian 10% dan 30% Tanpa Resign, Ini Syarat dan Caranya</title>
@@ -132,6 +132,15 @@
       <source>radarbogor.jawapos.com</source>
     </item>
     <item>
+      <title>Ada Kabar Penting bagi Penerima Bansos, Lansia dan Disabilitas Bisa Dibantu Seumur Hidup</title>
+      <link>https://radarbogor.jawapos.com/bansos/2612220025/ada-kabar-penting-bagi-penerima-bansos-lansia-dan-disabilitas-bisa-dibantu-seumur-hidup</link>
+      <guid>https://radarbogor.jawapos.com/bansos/2612220025/ada-kabar-penting-bagi-penerima-bansos-lansia-dan-disabilitas-bisa-dibantu-seumur-hidup</guid>
+      <pubDate>Tue, 22 Dec 2026 12:08:35 +0000</pubDate>
+      <category>Bansos</category>
+      <source>radarbogor.jawapos.com</source>
+      <ns1:content url="https://cdn-jjmn.jawapos.com/images/20/2026/12/22/ilustrasi-lansia-dan-penyandang-disabilitas-sebagai-penerima-manfaat-bantuan-sosial-bansosfotogemini-ai-VOggo.webp" medium="image"/>
+    </item>
+    <item>
       <title>Bansos 2027 Berubah! Pemerintah Siapkan 6 Kebijakan Baru, Ini Jadwal dan Calon Penerimanya</title>
       <link>https://radarbogor.jawapos.com/bansos/2612210018/bansos-2027-berubah-pemerintah-siapkan-6-kebijakan-baru-ini-jadwal-dan-calon-penerimanya</link>
       <guid>https://radarbogor.jawapos.com/bansos/2612210018/bansos-2027-berubah-pemerintah-siapkan-6-kebijakan-baru-ini-jadwal-dan-calon-penerimanya</guid>
@@ -211,15 +220,6 @@
       <category>Bansos</category>
       <source>radarbogor.jawapos.com</source>
       <ns1:content url="https://cdn-jjmn.jawapos.com/images/20/2026/12/10/ilustrasi-pendamping-pkh-melakukan-verifikasi-komitmen-untuk-memastikan-keluarga-penerima-manfaat-memenuhi-kewajiban-di-bidang-kesehatan-dan-pendidikanfotogemini-ai-sLq5i.webp" medium="image"/>
-    </item>
-    <item>
-      <title>Pemerintah Tegaskan Nominal BSU 2026 Tidak Dipangkas, Hanya Penyalurannya Bertahap</title>
-      <link>https://radarbogor.jawapos.com/bansos/2612090053/pemerintah-tegaskan-nominal-bsu-2026-tidak-dipangkas-hanya-penyalurannya-bertahap</link>
-      <guid>https://radarbogor.jawapos.com/bansos/2612090053/pemerintah-tegaskan-nominal-bsu-2026-tidak-dipangkas-hanya-penyalurannya-bertahap</guid>
-      <pubDate>Wed, 09 Dec 2026 17:18:18 +0000</pubDate>
-      <category>Bansos</category>
-      <source>radarbogor.jawapos.com</source>
-      <ns1:content url="https://cdn-jjmn.jawapos.com/images/20/2026/12/09/ilustrasi-penerima-bsu-2026-foto-instagram-at-bakomri-pXU9l.webp" medium="image"/>
     </item>
   </channel>
 </rss>
