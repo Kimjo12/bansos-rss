@@ -5,7 +5,7 @@
     <description>RSS Feed gabungan dari berbagai sumber berita Indonesia</description>
     <link>https://github.com/Kimjo12/bansos-rss</link>
     <language>id</language>
-    <lastBuildDate>Fri, 01 Jan 2027 01:05:24 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 09:08:01 +0000</lastBuildDate>
     <ns0:link href="https://Kimjo12.github.io/bansos-rss/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Cara Mencairkan JHT Sebagian 10% dan 30% Tanpa Resign, Ini Syarat dan Caranya</title>
@@ -132,6 +132,15 @@
       <source>radarbogor.jawapos.com</source>
     </item>
     <item>
+      <title>Hore, 3 Jenis Bansos Ini Dikabarkan Cair Kembali Tahun 2027</title>
+      <link>https://radarbogor.jawapos.com/bansos/2701010016/hore-3-jenis-bansos-ini-dikabarkan-cair-kembali-tahun-2027</link>
+      <guid>https://radarbogor.jawapos.com/bansos/2701010016/hore-3-jenis-bansos-ini-dikabarkan-cair-kembali-tahun-2027</guid>
+      <pubDate>Fri, 01 Jan 2027 08:54:47 +0000</pubDate>
+      <category>Bansos</category>
+      <source>radarbogor.jawapos.com</source>
+      <ns1:content url="https://cdn-jjmn.jawapos.com/images/20/2026/12/06/ilustrasi-penyaluran-dana-bansos-pip-tahun-2026-foto-pexelsdefrino-maasy-JJy6X.webp" medium="image"/>
+    </item>
+    <item>
       <title>Pencairan BSU 2026 Rp600 Ribu Via Kantor Pos Tutup Siang Ini, Cek Syaratnya</title>
       <link>https://radarbogor.jawapos.com/bansos/2612270005/pencairan-bsu-2026-rp600-ribu-via-kantor-pos-tutup-siang-ini-cek-syaratnya</link>
       <guid>https://radarbogor.jawapos.com/bansos/2612270005/pencairan-bsu-2026-rp600-ribu-via-kantor-pos-tutup-siang-ini-cek-syaratnya</guid>
@@ -211,15 +220,6 @@
       <category>Bansos</category>
       <source>radarbogor.jawapos.com</source>
       <ns1:content url="https://cdn-jjmn.jawapos.com/images/20/2026/12/14/ilustrasi-dana-bsu-2026-sudah-dicairkan-foto-pexelsdefrino-maasy-ApbBD.webp" medium="image"/>
-    </item>
-    <item>
-      <title>BSU Rp600 Ribu Mulai Cair Desember 2026, Ini 3 Cara Cek Status Penerima Manfaat</title>
-      <link>https://radarbogor.jawapos.com/bansos/2612120023/bsu-rp600-ribu-mulai-cair-desember-2026-ini-3-cara-cek-status-penerima-manfaat</link>
-      <guid>https://radarbogor.jawapos.com/bansos/2612120023/bsu-rp600-ribu-mulai-cair-desember-2026-ini-3-cara-cek-status-penerima-manfaat</guid>
-      <pubDate>Sat, 12 Dec 2026 08:39:20 +0000</pubDate>
-      <category>Bansos</category>
-      <source>radarbogor.jawapos.com</source>
-      <ns1:content url="https://cdn-jjmn.jawapos.com/images/20/2026/12/12/ilustrasi-pencairan-bsu-rp600-ribu-tahun-2026-foto-instagram-at-bakomri-B8Dip.webp" medium="image"/>
     </item>
   </channel>
 </rss>
