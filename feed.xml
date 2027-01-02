@@ -5,7 +5,7 @@
     <description>RSS Feed gabungan dari berbagai sumber berita Indonesia</description>
     <link>https://github.com/Kimjo12/bansos-rss</link>
     <language>id</language>
-    <lastBuildDate>Fri, 01 Jan 2027 23:06:24 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 04:27:06 +0000</lastBuildDate>
     <ns0:link href="https://Kimjo12.github.io/bansos-rss/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Cara Mencairkan JHT Sebagian 10% dan 30% Tanpa Resign, Ini Syarat dan Caranya</title>
@@ -132,6 +132,15 @@
       <source>radarbogor.jawapos.com</source>
     </item>
     <item>
+      <title>Bakom RI Sebut Pendaftaran Bansos 2027 Semakin Praktis, Begini Caranya</title>
+      <link>https://radarbogor.jawapos.com/bansos/2701020002/bakom-ri-sebut-pendaftaran-bansos-2027-semakin-praktis-begini-caranya</link>
+      <guid>https://radarbogor.jawapos.com/bansos/2701020002/bakom-ri-sebut-pendaftaran-bansos-2027-semakin-praktis-begini-caranya</guid>
+      <pubDate>Sat, 02 Jan 2027 06:06:30 +0000</pubDate>
+      <category>Bansos</category>
+      <source>radarbogor.jawapos.com</source>
+      <ns1:content url="https://cdn-jjmn.jawapos.com/images/20/2027/01/02/agen-perlinsos-membantu-proses-pendaftaran-bansos-foto-instagram-at-bakomri-1GCLA.webp" medium="image"/>
+    </item>
+    <item>
       <title>Hore, 3 Jenis Bansos Ini Dikabarkan Cair Kembali Tahun 2027</title>
       <link>https://radarbogor.jawapos.com/bansos/2701010016/hore-3-jenis-bansos-ini-dikabarkan-cair-kembali-tahun-2027</link>
       <guid>https://radarbogor.jawapos.com/bansos/2701010016/hore-3-jenis-bansos-ini-dikabarkan-cair-kembali-tahun-2027</guid>
@@ -211,15 +220,6 @@
       <category>Bansos</category>
       <source>radarbogor.jawapos.com</source>
       <ns1:content url="https://cdn-jjmn.jawapos.com/images/20/2026/12/15/ilustrasi-penyaluran-pkh-tahap-4-desember-2026-mulai-dicairkan-kepada-sejumlah-kpm-yang-memiliki-komponen-balita-dan-anak-sekolahfotogemini-ai-OUdCI.webp" medium="image"/>
-    </item>
-    <item>
-      <title>BSU 2026 Sudah Cair tapi Dana Belum Masuk Rekening? Cek Persyaratannya</title>
-      <link>https://radarbogor.jawapos.com/bansos/2612140053/bsu-2026-sudah-cair-tapi-dana-belum-masuk-rekening-cek-persyaratannya</link>
-      <guid>https://radarbogor.jawapos.com/bansos/2612140053/bsu-2026-sudah-cair-tapi-dana-belum-masuk-rekening-cek-persyaratannya</guid>
-      <pubDate>Mon, 14 Dec 2026 16:44:44 +0000</pubDate>
-      <category>Bansos</category>
-      <source>radarbogor.jawapos.com</source>
-      <ns1:content url="https://cdn-jjmn.jawapos.com/images/20/2026/12/14/ilustrasi-dana-bsu-2026-sudah-dicairkan-foto-pexelsdefrino-maasy-ApbBD.webp" medium="image"/>
     </item>
   </channel>
 </rss>
